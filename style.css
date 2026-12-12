@@ -1,0 +1,141 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #333;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  color: white;
+  padding: 35px 15px;
+}
+
+header h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+main {
+  max-width: 750px;
+  margin: auto;
+  padding: 15px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.stats div {
+  background: white;
+  padding: 18px 5px;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.panel {
+  background: white;
+  padding: 22px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 20px #0002;
+}
+
+.panel h2 {
+  margin-bottom: 18px;
+  color: #6546b9;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+button {
+  background: #7655cf;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  margin: 5px 3px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: .2s;
+}
+
+button:hover {
+  background: #5034a0;
+  transform: translateY(-2px);
+}
+
+.flashcard {
+  background: linear-gradient(135deg, #ffcf70, #ff8c94);
+  padding: 45px 15px;
+  text-align: center;
+  border-radius: 18px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  min-height: 140px;
+}
+
+.flashcard h2 {
+  color: #333;
+}
+
+#cardMeaning {
+  margin-top: 12px;
+  font-size: 18px;
+}
+
+#answers button {
+  display: block;
+  width: 100%;
+  background: #eee9ff;
+  color: #543c91;
+}
+
+#answers button:hover {
+  background: #d9ccff;
+}
+
+#result {
+  margin: 12px 0;
+  font-weight: bold;
+}
+
+li {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  list-style: none;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: white;
+}
+
+@media(max-width: 500px) {
+  header h1 {
+    font-size: 30px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
